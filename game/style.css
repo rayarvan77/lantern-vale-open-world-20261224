@@ -1,0 +1,33 @@
+/* Lantern Vale page frame: the canvas is the whole game, letterboxed on a
+   deep-teal backdrop so the golden-hour valley reads like a storybook plate. */
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #0d2b2e;
+  background: radial-gradient(120% 90% at 50% 30%, #17474b 0%, #0d2b2e 62%, #07191c 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  box-sizing: border-box;
+}
+#vale {
+  width: min(1280px, 100%);
+  aspect-ratio: 16 / 9;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 3px rgba(255, 196, 92, 0.35);
+  background: #7fb069;
+  cursor: crosshair;
+}
+#fallback {
+  display: none;
+  color: #ffe9bd;
+  text-align: center;
+}
+</style>
