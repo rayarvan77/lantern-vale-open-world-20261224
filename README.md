@@ -1,8 +1,8 @@
 # Lantern Vale — an open-world festival errand
 
-[![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![make.fun entry](https://make.fun/badge/best-open-world-game-20261224-0000.svg?view=entry)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![make.fun game](https://make.fun/badge/best-open-world-game-20261224-0000.svg?view=game)](https://make.fun)
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/rayarvan77/lantern-vale-open-world-20261224/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/rayarvan77/lantern-vale-open-world-20261224/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 Built for the [make.fun](https://make.fun) bounty
 [Make the best open world game](https://make.fun/bounty/best-open-world-game-20261224-0000).
